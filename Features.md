@@ -137,3 +137,12 @@ Support screen readers and keyboard users
 ## Core Tasks
 
 ARIA tags, keyboard navigation, high-contrast toggle
+
+# Home page
+
+## Description
+
+Connects all major features (Gallery, Upload, Login, Portfolio, etc.)
+
+## Core Tasks
+
